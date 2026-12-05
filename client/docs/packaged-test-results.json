@@ -1,0 +1,18 @@
+{
+  "platform": "win32",
+  "python": "3.13.12",
+  "executable": "client\\dist\\RMTerminal\\RMTerminal.exe",
+  "packaged": true,
+  "log_directory": "client\\logs\\integration-20261205-143135",
+  "results": [
+    {
+      "scenario": "normal",
+      "sent": 390,
+      "echoes": 390,
+      "sessions": 1,
+      "max_messages_per_second": 50,
+      "mean_rtt_ms": 3.37,
+      "result": "PASS"
+    }
+  ]
+}

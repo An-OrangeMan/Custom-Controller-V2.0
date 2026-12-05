@@ -1,0 +1,36 @@
+{
+  "platform": "win32",
+  "python": "3.13.12",
+  "executable": "client\\build\\RMTerminal.exe",
+  "packaged": false,
+  "log_directory": "client\\logs\\integration-20261205-143025",
+  "results": [
+    {
+      "scenario": "normal",
+      "sent": 389,
+      "echoes": 389,
+      "sessions": 1,
+      "max_messages_per_second": 50,
+      "mean_rtt_ms": 3.2,
+      "result": "PASS"
+    },
+    {
+      "scenario": "input-timeout",
+      "sent": 357,
+      "echoes": 357,
+      "sessions": 2,
+      "max_messages_per_second": 50,
+      "mean_rtt_ms": 3.34,
+      "result": "PASS"
+    },
+    {
+      "scenario": "broker-restart",
+      "sent": 433,
+      "echoes": 432,
+      "sessions": 2,
+      "max_messages_per_second": 50,
+      "mean_rtt_ms": 3.2,
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+test_accept_also_checks_timeout_without_poll (test_simulator.GateTests.test_accept_also_checks_timeout_without_poll) ... ok
+test_capacity_never_evicts_old_sessions (test_simulator.GateTests.test_capacity_never_evicts_old_sessions) ... ok
+test_duplicate_reverse_half_range_rejected (test_simulator.GateTests.test_duplicate_reverse_half_range_rejected) ... ok
+test_new_session_requires_disabled (test_simulator.GateTests.test_new_session_requires_disabled) ... ok
+test_retired_sessions_cannot_return (test_simulator.GateTests.test_retired_sessions_cannot_return) ... ok
+test_watchdog_exact_boundary_and_new_session_recovery (test_simulator.GateTests.test_watchdog_exact_boundary_and_new_session_recovery) ... ok
+test_wraparound (test_simulator.GateTests.test_wraparound) ... ok
+test_bad_lengths (test_simulator.ProtocolTests.test_bad_lengths) ... ok
+test_bad_protobuf_and_missing (test_simulator.ProtocolTests.test_bad_protobuf_and_missing) ... ok
+test_golden_48_bytes (test_simulator.ProtocolTests.test_golden_48_bytes) ... ok
+test_invalid_fields (test_simulator.ProtocolTests.test_invalid_fields) ... ok
+test_nonfinite_and_experimental_range (test_simulator.ProtocolTests.test_nonfinite_and_experimental_range) ... ok
+test_protobuf_wire_and_optional (test_simulator.ProtocolTests.test_protobuf_wire_and_optional) ... ok
+test_real_broker_peer_and_retained_rejection (test_simulator.TcpSmokeTests.test_real_broker_peer_and_retained_rejection) ... ok
+test_retained_will_never_broadcast_or_store (test_simulator.TcpSmokeTests.test_retained_will_never_broadcast_or_store) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 9.529s
+
+OK

@@ -1,0 +1,27 @@
+# Generated desktop files
+client/build/
+client/dist/
+client/.venv/
+client/logs/
+__pycache__/
+*.pyc
+# Firmware build output and personal IDE state
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.dep
+*.uvguix.*
+# Local research archives and machine configuration
+research/downloads/*
+!research/downloads/manifest.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key

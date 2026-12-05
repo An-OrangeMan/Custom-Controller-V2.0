@@ -1,0 +1,6 @@
+syntax = "proto3";
+package rm_terminal;
+// Official RM2027 V1.0.0 sections 2.2.2 and 2.2.20.
+// Package name is local; field numbers and wire types match the official schema.
+message CustomControl { optional bytes data = 1; }
+message CustomByteBlock { optional bytes data = 1; }

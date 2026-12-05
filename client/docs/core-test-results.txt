@@ -1,0 +1,15 @@
+********* Start testing of CoreTests *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 16.2.0), windows 11
+PASS   : CoreTests::initTestCase()
+PASS   : CoreTests::goldenFrame()
+PASS   : CoreTests::invalidFrames()
+PASS   : CoreTests::sequenceWrap()
+PASS   : CoreTests::armRequiresFreshEcho()
+PASS   : CoreTests::staleAndDuplicateEcho()
+PASS   : CoreTests::reconnectNeedsManualEnable()
+PASS   : CoreTests::echoTimeoutWhileInputFresh()
+PASS   : CoreTests::echoRequiresIdenticalFloatBits()
+PASS   : CoreTests::invalidInputAndClutch()
+PASS   : CoreTests::cleanupTestCase()
+Totals: 11 passed, 0 failed, 0 skipped, 0 blacklisted, 3ms
+********* Finished testing of CoreTests *********
